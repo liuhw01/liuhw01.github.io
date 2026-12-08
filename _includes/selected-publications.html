@@ -5,7 +5,6 @@
   --pub-link: #175b87;
   --pub-line: #dce4eb;
   color: var(--pub-text);
-  container-type: inline-size;
   line-height: 1.52;
 }
 .hl-pubs .hl-pubs__header {
@@ -27,34 +26,10 @@
 }
 .hl-pubs p { margin: 0; }
 .hl-pubs .hl-pubs__row {
-  display: grid;
-  grid-template-columns: minmax(0, 39fr) minmax(0, 61fr);
-  align-items: center;
-  gap: clamp(.95rem, 2.7vw, 1.65rem);
-  padding: 1.1rem 0;
+  padding: .9rem 0;
   border-bottom: 1px solid var(--pub-line);
 }
 .hl-pubs .hl-pubs__row:last-child { border-bottom: 0; }
-.hl-pubs .hl-pubs__media {
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  border: 1px solid var(--pub-line);
-  border-radius: .48rem;
-  background: #fff;
-}
-.hl-pubs .hl-pubs__media :is(img, video) {
-  display: block;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  border-radius: 0;
-  box-shadow: none;
-  margin: 0;
-  object-fit: contain;
-}
-.hl-pubs .hl-pubs__media video { background: #17232f; }
-.hl-pubs .hl-pubs__info { min-width: 0; }
-.hl-pubs .hl-pubs__row--text .hl-pubs__info { grid-column: 2; }
 .hl-pubs .hl-pubs__title {
   font-size: clamp(1rem, 1.75vw, 1.13rem);
   font-weight: 720;
@@ -94,11 +69,6 @@
   font-size: .82rem;
   padding-top: .65rem;
 }
-@container (max-width: 520px) {
-  .hl-pubs .hl-pubs__row { grid-template-columns: 1fr; gap: .7rem; }
-  .hl-pubs .hl-pubs__media { width: min(100%, 28rem); }
-  .hl-pubs .hl-pubs__row--text .hl-pubs__info { grid-column: 1; }
-}
 </style>
 <section class="hl-pubs" aria-labelledby="-selected-publications-full-list">
   <header class="hl-pubs__header">
@@ -106,99 +76,43 @@
     <a href="{{ '/publication/' | relative_url }}">Full publication list</a>
   </header>
   <article class="hl-pubs__row" id="publication-rehearsalworld">
-    <div class="hl-pubs__media">
-      <video aria-label="A robot grasps and lifts a white rope with the 3D rope trajectories overlaid" muted loop playsinline controls preload="metadata" poster="{{ '/images/publications/rehearsalworld-rope.webp' | relative_url }}">
-        <source src="{{ '/images/publications/rehearsalworld-rope.mp4' | relative_url }}" type="video/mp4">
-        <img src="{{ '/images/publications/rehearsalworld-rope.webp' | relative_url }}" alt="A robot grasps and lifts a white rope with the 3D rope trajectories overlaid" width="960" height="540">
-      </source></video>
-    </div>
-    <div class="hl-pubs__info">
-      <h2 class="hl-pubs__title">Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models</h2>
-      <p class="hl-pubs__authors">Guangyu Liu, Hanzhang Wang, Huijia Zhang, Hanbei Zhan, Linjie Hu, Bin Xiao, Xuan Zhou, Dong Zhang, <strong>Hanwei Liu</strong><sup>*</sup></p>
-      <p class="hl-pubs__venue">arXiv preprint · 2026</p>
-      <p class="hl-pubs__links"><a href="https://arxiv.org/abs/2611.34288">arXiv</a></p>
-    </div>
+    <h2 class="hl-pubs__title">Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models</h2>
+    <p class="hl-pubs__authors">Guangyu Liu, Hanzhang Wang, Huijia Zhang, Hanbei Zhan, Linjie Hu, Bin Xiao, Xuan Zhou, Dong Zhang, <strong>Hanwei Liu</strong><sup>*</sup></p>
+    <p class="hl-pubs__venue">arXiv preprint · 2026</p>
+    <p class="hl-pubs__links"><a href="https://arxiv.org/abs/2611.34288">arXiv</a></p>
   </article>
   <article class="hl-pubs__row" id="publication-reactworld">
-    <div class="hl-pubs__media">
-      <video aria-label="Fold the tablecloth. Synchronized interaction role colors and displacement arrows." muted loop playsinline controls preload="metadata" poster="{{ '/images/publications/reactworld-tablecloth.webp' | relative_url }}">
-        <source src="{{ '/images/publications/reactworld-tablecloth.mp4' | relative_url }}" type="video/mp4">
-        <img src="{{ '/images/publications/reactworld-tablecloth.webp' | relative_url }}" alt="Fold the tablecloth. Synchronized interaction role colors and displacement arrows." width="960" height="540">
-      </source></video>
-    </div>
-    <div class="hl-pubs__info">
-      <h2 class="hl-pubs__title">ReactWorld: Structuring Interaction Responses for Embodied Video Generation</h2>
-      <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Huijia Zhang, Hanzhang Wang, Guangyu Liu, Hanbei Zhan, Linjie Hu, Bin Xiao, Xuan Zhou, Dong Zhang</p>
-      <p class="hl-pubs__venue">arXiv preprint · 2026</p>
-      <p class="hl-pubs__links"><a href="https://metaengine-world.github.io/ReactWorld/">Project</a> <a href="https://arxiv.org/abs/2611.06120">arXiv</a></p>
-    </div>
+    <h2 class="hl-pubs__title">ReactWorld: Structuring Interaction Responses for Embodied Video Generation</h2>
+    <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Huijia Zhang, Hanzhang Wang, Guangyu Liu, Hanbei Zhan, Linjie Hu, Bin Xiao, Xuan Zhou, Dong Zhang</p>
+    <p class="hl-pubs__venue">arXiv preprint · 2026</p>
+    <p class="hl-pubs__links"><a href="https://metaengine-world.github.io/ReactWorld/">Project</a> <a href="https://arxiv.org/abs/2611.06120">arXiv</a></p>
   </article>
-  <article class="hl-pubs__row hl-pubs__row--text" id="publication-happyface">
-    <div class="hl-pubs__info">
-      <h2 class="hl-pubs__title">Happyface: High-Fidelity Audio-Driven Talking Face Generation</h2>
-      <p class="hl-pubs__venue">Under review</p>
-    </div>
+  <article class="hl-pubs__row" id="publication-happyface">
+    <h2 class="hl-pubs__title">Happyface: High-Fidelity Audio-Driven Talking Face Generation</h2>
+    <p class="hl-pubs__venue">Under review</p>
   </article>
   <article class="hl-pubs__row" id="publication-norface">
-    <div class="hl-pubs__media">
-      <img src="{{ '/images/publications/norface-identity-normalization.webp' | relative_url }}" alt="Norface AffectNet result. One smiling input is normalized to two target identities with the expression preserved." width="960" height="540" loading="lazy" decoding="async">
-    </div>
-    <div class="hl-pubs__info">
-      <h2 class="hl-pubs__title">Norface: Improving Facial Expression Analysis by Identity Normalization</h2>
-      <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Rudong An, Zhimeng Zhang, Bowen Ma, Wei Zhang, Yan Song, Yujing Hu, Wei Chen, Yu Ding</p>
-      <p class="hl-pubs__venue">ECCV 2024</p>
-      <p class="hl-pubs__links"><a href="https://norface-fea.github.io/">Project</a> <a href="https://arxiv.org/abs/2407.15617">arXiv</a> <a href="https://github.com/liuhw01/Norface">Code</a></p>
-    </div>
+    <h2 class="hl-pubs__title">Norface: Improving Facial Expression Analysis by Identity Normalization</h2>
+    <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Rudong An, Zhimeng Zhang, Bowen Ma, Wei Zhang, Yan Song, Yujing Hu, Wei Chen, Yu Ding</p>
+    <p class="hl-pubs__venue">ECCV 2024</p>
+    <p class="hl-pubs__links"><a href="https://norface-fea.github.io/">Project</a> <a href="https://arxiv.org/abs/2407.15617">arXiv</a> <a href="https://github.com/liuhw01/Norface">Code</a></p>
   </article>
   <article class="hl-pubs__row" id="publication-duml">
-    <div class="hl-pubs__media">
-      <img src="{{ '/images/publications/duml.webp' | relative_url }}" alt="DUML architecture across multiple source domains and the target domain" width="960" height="540" loading="lazy" decoding="async">
-    </div>
-    <div class="hl-pubs__info">
-      <h2 class="hl-pubs__title">Learning from More: Combating Uncertainty Cross-multidomain for Facial Expression Recognition</h2>
-      <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Huiling Cai, Qingcheng Lin, Xuefeng Li, Hui Xiao</p>
-      <p class="hl-pubs__venue">ACM Multimedia 2023</p>
-      <p class="hl-pubs__links"><a href="https://doi.org/10.1145/3581783.3611702">Paper</a> <a href="https://github.com/liuhw01/DUML">Code</a></p>
-    </div>
+    <h2 class="hl-pubs__title">Learning from More: Combating Uncertainty Cross-multidomain for Facial Expression Recognition</h2>
+    <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Huiling Cai, Qingcheng Lin, Xuefeng Li, Hui Xiao</p>
+    <p class="hl-pubs__venue">ACM Multimedia 2023</p>
+    <p class="hl-pubs__links"><a href="https://doi.org/10.1145/3581783.3611702">Paper</a> <a href="https://github.com/liuhw01/DUML">Code</a></p>
   </article>
   <article class="hl-pubs__row" id="publication-diffsfsr">
-    <div class="hl-pubs__media">
-      <img src="{{ '/images/publications/diffsfsr.webp' | relative_url }}" alt="Three different expressions generated for the same portrait identity" width="960" height="540" loading="lazy" decoding="async">
-    </div>
-    <div class="hl-pubs__info">
-      <h2 class="hl-pubs__title">DiffSFSR: Towards a Simultaneous and Granular Identity-Expression Control in Personalized Face Generation</h2>
-      <p class="hl-pubs__venue">CVPR 2024 · Project collaboration</p>
-      <p class="hl-pubs__links"><a href="https://diffsfsr.github.io/">Project</a> <a href="https://arxiv.org/abs/2401.01207">arXiv</a></p>
-    </div>
+    <h2 class="hl-pubs__title">DiffSFSR: Towards a Simultaneous and Granular Identity-Expression Control in Personalized Face Generation</h2>
+    <p class="hl-pubs__venue">CVPR 2024 · Project collaboration</p>
+    <p class="hl-pubs__links"><a href="https://diffsfsr.github.io/">Project</a> <a href="https://arxiv.org/abs/2401.01207">arXiv</a></p>
   </article>
   <article class="hl-pubs__row" id="publication-amp-net">
-    <div class="hl-pubs__media">
-      <img src="{{ '/images/publications/amp-net.webp' | relative_url }}" alt="AMP-Net architecture with global, local and salient facial perception pathways" width="960" height="540" loading="lazy" decoding="async">
-    </div>
-    <div class="hl-pubs__info">
-      <h2 class="hl-pubs__title">AMP-Net: Adaptive Multilayer Perceptual Attention Network for Facial Expression Recognition</h2>
-      <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Huiling Cai, Qingcheng Lin, Xuefeng Li, Hui Xiao</p>
-      <p class="hl-pubs__venue">IEEE TCSVT · 2022</p>
-      <p class="hl-pubs__links"><a href="https://doi.org/10.1109/TCSVT.2022.3165321">Paper</a> <a href="https://github.com/liuhw01/AMP-Net">Code</a></p>
-    </div>
+    <h2 class="hl-pubs__title">AMP-Net: Adaptive Multilayer Perceptual Attention Network for Facial Expression Recognition</h2>
+    <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Huiling Cai, Qingcheng Lin, Xuefeng Li, Hui Xiao</p>
+    <p class="hl-pubs__venue">IEEE TCSVT · 2022</p>
+    <p class="hl-pubs__links"><a href="https://doi.org/10.1109/TCSVT.2022.3165321">Paper</a> <a href="https://github.com/liuhw01/AMP-Net">Code</a></p>
   </article>
   <p class="hl-pubs__note">* Corresponding author.</p>
 </section>
-<script>
-(() => {
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
-      !('IntersectionObserver' in window)) return;
-  const videos = document.querySelectorAll('.hl-pubs__media video');
-  const observer = new IntersectionObserver((entries) => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      entry.target.play().catch(() => {});
-      observer.unobserve(entry.target);
-    }
-  }, { threshold: 0.45 });
-  for (const video of videos) {
-    video.muted = true;
-    observer.observe(video);
-  }
-})();
-</script>
