@@ -1,118 +1,50 @@
-<style>
-.hl-pubs {
-  --pub-text: #1e2b34;
-  --pub-muted: #52616e;
-  --pub-link: #175b87;
-  --pub-line: #dce4eb;
-  color: var(--pub-text);
-  line-height: 1.52;
-}
-.hl-pubs .hl-pubs__header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: .25rem 1rem;
-  padding: 0 0 .75rem;
-  border-bottom: 1px solid var(--pub-line);
-}
-.hl-pubs .hl-pubs__header h1 {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  color: var(--pub-text);
-  font-size: clamp(1.42rem, 3.6vw, 1.92rem);
-  line-height: 1.2;
-}
-.hl-pubs p { margin: 0; }
-.hl-pubs .hl-pubs__row {
-  padding: .9rem 0;
-  border-bottom: 1px solid var(--pub-line);
-}
-.hl-pubs .hl-pubs__row:last-child { border-bottom: 0; }
-.hl-pubs .hl-pubs__title {
-  font-size: clamp(1rem, 1.75vw, 1.13rem);
-  font-weight: 720;
-  line-height: 1.33;
-  letter-spacing: -.014em;
-  margin: 0;
-  color: var(--pub-text);
-}
-.hl-pubs .hl-pubs__authors,
-.hl-pubs .hl-pubs__venue {
-  font-size: .89rem;
-  margin-top: .34rem;
-  color: var(--pub-muted);
-  line-height: 1.46;
-}
-.hl-pubs .hl-pubs__authors strong { color: var(--pub-text); }
-.hl-pubs .hl-pubs__links {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: .28rem .9rem;
-  margin-top: .53rem;
-}
-.hl-pubs a {
-  color: var(--pub-link);
-  font-weight: 630;
-  font-size: .89rem;
-  text-decoration: none;
-}
-.hl-pubs a:focus-visible,
-.hl-pubs a:hover {
-  text-decoration: underline;
-  text-underline-offset: .22em;
-}
-.hl-pubs .hl-pubs__note {
-  color: var(--pub-muted);
-  font-size: .82rem;
-  padding-top: .65rem;
-}
-</style>
-<section class="hl-pubs" aria-labelledby="-selected-publications-full-list">
-  <header class="hl-pubs__header">
-    <h1 id="-selected-publications-full-list">Selected Publications</h1>
-    <a href="{{ '/publication/' | relative_url }}">Full publication list</a>
-  </header>
-  <article class="hl-pubs__row" id="publication-rehearsalworld">
-    <h2 class="hl-pubs__title">Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models</h2>
-    <p class="hl-pubs__authors">Guangyu Liu, Hanzhang Wang, Huijia Zhang, Hanbei Zhan, Linjie Hu, Bin Xiao, Xuan Zhou, Dong Zhang, <strong>Hanwei Liu</strong><sup>*</sup></p>
-    <p class="hl-pubs__venue">arXiv preprint · 2026</p>
-    <p class="hl-pubs__links"><a href="https://arxiv.org/abs/2611.34288">arXiv</a></p>
-  </article>
-  <article class="hl-pubs__row" id="publication-reactworld">
-    <h2 class="hl-pubs__title">ReactWorld: Structuring Interaction Responses for Embodied Video Generation</h2>
-    <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Huijia Zhang, Hanzhang Wang, Guangyu Liu, Hanbei Zhan, Linjie Hu, Bin Xiao, Xuan Zhou, Dong Zhang</p>
-    <p class="hl-pubs__venue">arXiv preprint · 2026</p>
-    <p class="hl-pubs__links"><a href="https://metaengine-world.github.io/ReactWorld/">Project</a> <a href="https://arxiv.org/abs/2611.06120">arXiv</a></p>
-  </article>
-  <article class="hl-pubs__row" id="publication-happyface">
-    <h2 class="hl-pubs__title">Happyface: High-Fidelity Audio-Driven Talking Face Generation</h2>
-    <p class="hl-pubs__venue">Under review</p>
-  </article>
-  <article class="hl-pubs__row" id="publication-norface">
-    <h2 class="hl-pubs__title">Norface: Improving Facial Expression Analysis by Identity Normalization</h2>
-    <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Rudong An, Zhimeng Zhang, Bowen Ma, Wei Zhang, Yan Song, Yujing Hu, Wei Chen, Yu Ding</p>
-    <p class="hl-pubs__venue">ECCV 2024</p>
-    <p class="hl-pubs__links"><a href="https://norface-fea.github.io/">Project</a> <a href="https://arxiv.org/abs/2407.15617">arXiv</a> <a href="https://github.com/liuhw01/Norface">Code</a></p>
-  </article>
-  <article class="hl-pubs__row" id="publication-duml">
-    <h2 class="hl-pubs__title">Learning from More: Combating Uncertainty Cross-multidomain for Facial Expression Recognition</h2>
-    <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Huiling Cai, Qingcheng Lin, Xuefeng Li, Hui Xiao</p>
-    <p class="hl-pubs__venue">ACM Multimedia 2023</p>
-    <p class="hl-pubs__links"><a href="https://doi.org/10.1145/3581783.3611702">Paper</a> <a href="https://github.com/liuhw01/DUML">Code</a></p>
-  </article>
-  <article class="hl-pubs__row" id="publication-diffsfsr">
-    <h2 class="hl-pubs__title">DiffSFSR: Towards a Simultaneous and Granular Identity-Expression Control in Personalized Face Generation</h2>
-    <p class="hl-pubs__venue">CVPR 2024 · Project collaboration</p>
-    <p class="hl-pubs__links"><a href="https://diffsfsr.github.io/">Project</a> <a href="https://arxiv.org/abs/2401.01207">arXiv</a></p>
-  </article>
-  <article class="hl-pubs__row" id="publication-amp-net">
-    <h2 class="hl-pubs__title">AMP-Net: Adaptive Multilayer Perceptual Attention Network for Facial Expression Recognition</h2>
-    <p class="hl-pubs__authors"><strong>Hanwei Liu</strong>, Huiling Cai, Qingcheng Lin, Xuefeng Li, Hui Xiao</p>
-    <p class="hl-pubs__venue">IEEE TCSVT · 2022</p>
-    <p class="hl-pubs__links"><a href="https://doi.org/10.1109/TCSVT.2022.3165321">Paper</a> <a href="https://github.com/liuhw01/AMP-Net">Code</a></p>
-  </article>
-  <p class="hl-pubs__note">* Corresponding author.</p>
-</section>
+<h1 id="-selected-publications-full-list">📝 Selected Publications [<a href="{{ '/publication/' | relative_url }}">Full List</a>]</h1>
+<p>* for the corresponding author.</p>
+
+<ul>
+  <li id="publication-rehearsalworld"><a href="https://arxiv.org/abs/2611.34288">Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models</a>
+    <ul>
+      <li>Guangyu Liu, Hanzhang Wang, Huijia Zhang, Hanbei Zhan, Linjie Hu, Bin Xiao, Xuan Zhou, Dong Zhang, <strong>Hanwei Liu</strong><sup>*</sup></li>
+      <li>arXiv preprint · 2026</li>
+    </ul>
+  </li>
+  <li id="publication-reactworld"><a href="https://arxiv.org/abs/2611.06120">ReactWorld: Structuring Interaction Responses for Embodied Video Generation</a>
+    <ul>
+      <li><strong>Hanwei Liu</strong>, Huijia Zhang, Hanzhang Wang, Guangyu Liu, Hanbei Zhan, Linjie Hu, Bin Xiao, Xuan Zhou, Dong Zhang</li>
+      <li>arXiv preprint · 2026</li>
+      <li><a href="https://metaengine-world.github.io/ReactWorld/">Project</a></li>
+    </ul>
+  </li>
+  <li id="publication-happyface">Happyface: High-Fidelity Audio-Driven Talking Face Generation
+    <ul>
+      <li>Under review</li>
+    </ul>
+  </li>
+  <li id="publication-norface"><a href="https://arxiv.org/abs/2407.15617">Norface: Improving Facial Expression Analysis by Identity Normalization</a>
+    <ul>
+      <li><strong>Hanwei Liu</strong>, Rudong An, Zhimeng Zhang, Bowen Ma, Wei Zhang, Yan Song, Yujing Hu, Wei Chen, Yu Ding</li>
+      <li>ECCV 2024</li>
+      <li><a href="https://norface-fea.github.io/">Project</a> · <a href="https://github.com/liuhw01/Norface">Code</a></li>
+    </ul>
+  </li>
+  <li id="publication-duml"><a href="https://doi.org/10.1145/3581783.3611702">Learning from More: Combating Uncertainty Cross-multidomain for Facial Expression Recognition</a>
+    <ul>
+      <li><strong>Hanwei Liu</strong>, Huiling Cai, Qingcheng Lin, Xuefeng Li, Hui Xiao</li>
+      <li>ACM Multimedia 2023</li>
+      <li><a href="https://github.com/liuhw01/DUML">Code</a></li>
+    </ul>
+  </li>
+  <li id="publication-diffsfsr"><a href="https://arxiv.org/abs/2401.01207">DiffSFSR: Towards a Simultaneous and Granular Identity-Expression Control in Personalized Face Generation</a>
+    <ul>
+      <li>CVPR 2024 · Project collaboration</li>
+      <li><a href="https://diffsfsr.github.io/">Project</a></li>
+    </ul>
+  </li>
+  <li id="publication-amp-net"><a href="https://doi.org/10.1109/TCSVT.2022.3165321">AMP-Net: Adaptive Multilayer Perceptual Attention Network for Facial Expression Recognition</a>
+    <ul>
+      <li><strong>Hanwei Liu</strong>, Huiling Cai, Qingcheng Lin, Xuefeng Li, Hui Xiao</li>
+      <li>IEEE TCSVT · 2022</li>
+      <li><a href="https://github.com/liuhw01/AMP-Net">Code</a></li>
+    </ul>
+  </li>
+</ul>
