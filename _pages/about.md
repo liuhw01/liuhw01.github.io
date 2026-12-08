@@ -50,32 +50,7 @@ My technical trajectory is: facial expression recognition and affective computin
 - *2023.01*: &nbsp;🎉🎉 Our paper "A Comprehensive Study on Quality Assurance Tools for Java" was accepted by ISSTA 2023.
 - *2022.02*: &nbsp;🎉🎉 I joined Nanyang Technological University as a visiting Ph.D. student.  -->
 
-# 📝 Selected Publications [[Full List](/publication/)]
-\* for the corresponding author.
-
-- Happyface: High-Fidelity Audio-Driven Talking Face Generation.
-  - Under review
-
-- [Multi-modal expressive personality recognition in data non-ideal audiovisual based on multi-scale feature enhancement and modal augment.](https://arxiv.org/pdf/2503.06108?)
-  - Weixuan Kong, Jinpeng Yu, Zijun Li, **Hanwei Liu**, Jiqing Qu, Hui Xiao, Xuefeng Li
-  - Under review
-
-- [Norface: Improving Facial Expression Analysis by Identity Normalization.](https://arxiv.org/pdf/2407.15617)
-  - **Hanwei Liu**, Rudong An, Zhimeng Zhang, Bowen Ma, Wei Zhang, Yan Song, Yujing Hu, Wei Chen, and Yu Ding
-  - The 18th European Conference on Computer Vision (ECCV 2024)
-
-- [Learning from more: Combating uncertainty cross-multidomain for facial expression recognition](https://dl.acm.org/doi/pdf/10.1145/3581783.3611702) 
-  - **Hanwei Liu**, Huiling Cai, Qingcheng Lin, Xuefeng Li, Hui Xiao
-  - Proceedings of the 31st ACM International Conference on Multimedia (ACMMM 2023)
-
-- [A review of intelligent music generation systems](https://link.springer.com/article/10.1007/s00521-024-09418-2) 
-  - Lei Wang, Ziyi Zhao, **Hanwei Liu**, Junwei Pang, Yi Qin, Qidi Wu
-  - Neural Computing and Applications
-
-- [Adaptive multilayer perceptual attention network for facial expression recognition](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9750079)
-  - **Hanwei Liu**, Huiling Cai, Qingcheng Lin, Xuefeng Li, Hui Xiao
-  - IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT)
-
+{% include selected-publications.html %}
 
 # 📖 Educations & Work Experience
 - *2025 – *, Researcher, Huawei, Inc. (huawei.com).
