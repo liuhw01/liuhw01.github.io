@@ -4,7 +4,7 @@ title: "Homepage"
 excerpt: ""
 layout: homepage
 research_intro: >-
-  My research focuses on **World Models, Physical AI, and 3D/4D scene representation and rendering**. I work on connecting photorealistic rendering with physical dynamics for autonomous driving and embodied intelligence. My earlier work includes **digital human generation and facial animation**.
+  My current research focuses on **World Models, Physical AI, 3D/4D scene representation and rendering, and AIGC**. I am particularly interested in building world models that bridge photorealistic rendering and physical dynamics, enabling realistic and physically plausible prediction, interaction, and simulation of the real world.
 redirect_from:
   - /about/
   - /about.html
