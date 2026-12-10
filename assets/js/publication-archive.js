@@ -59,24 +59,34 @@ async function renderBibliography() {
   const parser = new BibtexParser();
   parser.setInput(await response.text());
   parser.bibtex();
-  const papers = Object.values(parser.getEntries()).sort((a, b) => Number(b.YEAR) - Number(a.YEAR));
+  const citations = Object.values(parser.getEntries()).map((paper) => ({
+    year: paper.YEAR,
+    item: createCitation(paper)
+  }));
+  for (const item of records.querySelectorAll('[data-publication-year]')) {
+    citations.push({ year: item.dataset.publicationYear, item });
+  }
+  citations.sort((a, b) => Number(b.year) - Number(a.year));
+
   let year = null;
   let list;
   const fragment = document.createDocumentFragment();
-  for (const paper of papers) {
-    if (paper.YEAR !== year) {
-      year = paper.YEAR;
+  for (const citation of citations) {
+    if (citation.year !== year) {
+      year = citation.year;
       const heading = document.createElement('h2');
       heading.id = `publications-${year}`;
       heading.textContent = year;
       list = document.createElement('ul');
       fragment.append(heading, list);
     }
-    list.append(createCitation(paper));
+    list.append(citation.item);
   }
   records.replaceChildren(fragment);
 }
 
 renderBibliography().catch(() => {
-  records.textContent = 'The bibliography could not load. You can download the BibTeX file above.';
+  const message = document.createElement('p');
+  message.textContent = 'The bibliography could not load. You can download the BibTeX file above.';
+  records.before(message);
 });
