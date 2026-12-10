@@ -7,8 +7,12 @@ redirect_from:
   - /publication.html
 ---
 
-<div id="publication-archive" data-bibtex="{{ site.bibtex | relative_url }}">
-  <p><a href="{{ site.bibtex | relative_url }}">Download the bibliography (BibTeX)</a></p>
+{% assign fallback_revision = site.time | date: '%s' %}
+{% assign archive_revision = site.github.build_revision | default: fallback_revision %}
+{% assign bibtex_url = site.bibtex | relative_url %}
+
+<div id="publication-archive" data-bibtex="{{ bibtex_url }}?v={{ archive_revision }}">
+  <p><a href="{{ bibtex_url }}?v={{ archive_revision }}">Download the bibliography (BibTeX)</a></p>
   <div class="archive-records"></div>
 </div>
 
@@ -21,5 +25,5 @@ redirect_from:
   </li>
 </ul>
 
-<script defer src="{{ '/assets/js/bibtex_js.js' | relative_url }}"></script>
-<script defer src="{{ '/assets/js/publication-archive.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/bibtex_js.js' | relative_url }}?v={{ archive_revision }}"></script>
+<script defer src="{{ '/assets/js/publication-archive.js' | relative_url }}?v={{ archive_revision }}"></script>
