@@ -373,13 +373,9 @@ function bibtex_js_draw() {
   (new BibtexDisplay()).displayBibtex($("#bibtex_input").val(), $("#bibtex_display"));
 }
 
-// check whether or not jquery is present
-if (typeof jQuery == 'undefined') {  
-  // an interesting idea is loading jquery here. this might be added
-  // in the future.
-  alert("Please include jquery in all pages using bibtex_js!");
-} else {
-  // draw bibtex when loaded
+// The parser can also be used on pages that supply their own renderer.
+if (typeof jQuery !== 'undefined' && document.getElementById('bibtex_input') &&
+    document.getElementById('bibtex_display')) {
   $(document).ready(function () {
     // check for template, add default
     if ($(".bibtex_template").size() == 0) {

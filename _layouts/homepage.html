@@ -13,41 +13,54 @@ layout: compress
   {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
 </head>
 <body>
-  <a class="skip-link" href="#about-me">Skip to content</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <div class="home-shell site-header-inner">
       <a class="site-name" href="{{ '/' | relative_url }}">Hanwei Liu</a>
-      <nav aria-label="On this page">
-        <a href="#about-me">About</a>
-        <a href="#-selected-publications-full-list">Publications</a>
-        <a href="#-news">News</a>
-        <a href="#-educations--work-experience">Experience</a>
-      </nav>
     </div>
   </header>
-  <main class="home-shell" id="about-me">
-    <section class="home-intro" aria-labelledby="home-name">
-      <img class="home-portrait" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name | escape }}" width="1138" height="1424" fetchpriority="high">
-      <div class="home-intro-text">
+  {% if page.research_intro %}
+  <main class="home-shell home-grid" id="main-content">
+    <nav class="home-directory" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#about-me">About</a>
+      <a href="#-selected-publications-full-list">Publications</a>
+      <a href="#-news">News</a>
+      <a href="#background">Background</a>
+      <a href="#-educations--work-experience">Experience</a>
+      <a href="#-services">Service</a>
+    </nav>
+    <div class="home-main">
+      <section class="home-intro" id="about-me" aria-labelledby="home-name">
         <div class="home-identity">
-          <h1 id="home-name">Hanwei Liu <span lang="zh">刘汉伟</span></h1>
-          <p class="home-affiliation">{{ site.author.bio | replace: " | ", " · " | escape }}{% if site.author.location %} <span class="home-location">{{ site.author.location | escape }}</span>{% endif %}</p>
+          <img class="home-portrait" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name | escape }}" width="1138" height="1424" fetchpriority="high">
+          <div>
+            <h1 id="home-name">Hanwei Liu <span lang="zh">刘汉伟</span></h1>
+            <p class="home-affiliation">{{ site.author.bio | replace: " | ", " · " | escape }}{% if site.author.location %} <span class="home-location">{{ site.author.location | escape }}</span>{% endif %}</p>
+            <div class="profile-links">
+              {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>{% endif %}
+              {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
+              {% if site.author.email %}<a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
+              {% if site.author.dblp %}<a href="{{ site.author.dblp }}">DBLP</a>{% endif %}
+              {% if site.author.orcid %}<a href="{{ site.author.orcid }}">ORCID</a>{% endif %}
+            </div>
+          </div>
         </div>
         <div class="home-summary">
           {{ page.research_intro | markdownify }}
-          <div class="profile-links">
-            {% if site.author.googlescholar %}<a class="profile-primary" href="{{ site.author.googlescholar | escape }}">Google Scholar</a>{% endif %}
-            {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
-            {% if site.author.email %}<a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
-            {% if site.author.dblp %}<a href="{{ site.author.dblp }}">DBLP</a>{% endif %}
-            {% if site.author.orcid %}<a href="{{ site.author.orcid }}">ORCID</a>{% endif %}
-          </div>
         </div>
+      </section>
+      <div class="home-content">
+        {{ content }}
       </div>
-    </section>
-    <div class="home-content">
-      {{ content }}
     </div>
   </main>
+  <script defer src="{{ '/assets/js/publication-demos.js' | relative_url }}"></script>
+  {% else %}
+  <main class="home-shell home-content publication-archive" id="main-content">
+    <h1>{{ page.title | escape }}</h1>
+    {{ content }}
+  </main>
+  {% endif %}
 </body>
 </html>
